@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Descobrimento do Brasil</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #f4e1c1;
+      color: #2c2c2c;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #7b2d26;
+      color: #fffaf0;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      background-color: #fffaf0;
+      border: 2px solid #5c4033;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    section:hover {
+      transform: scale(1.02);
+      box-shadow: 4px 4px 15px rgba(0,0,0,0.2);
+    }
+
+    section h2 {
+      color: #7b2d26;
+      margin-top: 0;
+    }
+
+    section p {
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #5c4033;
+    }
+
+    /* Container da animação */
+    .intro {
+      position: fixed;
+      width: 250px;
+      height: 250px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: #f4e1c1;
+      border: 2px solid #5c4033;
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      flex-direction: column;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+      z-index: 1000;
+      overflow: hidden;
+    }
+
+    /* Mar minimalista */
+    .sea {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 50px;
+      background: #1E90FF;
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      overflow: hidden;
+    }
+
+    .wave {
+      position: absolute;
+      bottom: 0;
+      width: 200%;
+      height: 20px;
+      background: rgba(255, 255, 255, 0.4);
+      border-radius: 100%;
+      animation: wave 2s infinite linear;
+    }
+
+    .wave:nth-child(2) {
+      animation-delay: -1s;
+      opacity: 0.6;
+    }
+
+    @keyframes wave {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Caravela em CSS */
+    .ship {
+      position: absolute;
+      bottom: 50px;
+      left: -80px;
+      width: 50px;
+      height: 50px;
+      animation: sail 3s forwards;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Casco do navio */
+    .hull {
+      width: 50px;
+      height: 15px;
+      background-color: #8b5a2b;
+      border-bottom-left-radius: 10px;
+      border-bottom-right-radius: 10px;
+    }
+
+    /* Vela */
+    .sail {
+      width: 0;
+      height: 0;
+      border-left: 15px solid transparent;
+      border-right: 15px solid transparent;
+      border-bottom: 25px solid #fff;
+      margin-bottom: 5px;
+    }
+
+    @keyframes sail {
+      0% { left: -80px; }
+      100% { left: 85px; } /* dentro do quadrado */
+    }
+
+    /* Título minimalista */
+    .title-intro {
+      position: absolute;
+      top: 10px;
+      width: 100%;
+      text-align: center;
+      font-size: 1rem;
+      color: #7b2d26;
+      font-weight: bold;
+      opacity: 0;
+      animation: fadeIn 1s forwards;
+      animation-delay: 2.5s;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+    <!-- Adicione no início do <body> de cada página de evento -->
+<button id="btnVoltar" onclick="window.location.href='MAIN.HTML'" style="
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: #5c4033;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 1001;
+  display: none;
+">← Voltar</button>
+  <header style="display:none;">
+    <h1>O Descobrimento do Brasil</h1>
+  </header>
+
+  <main style="display:none;">
+    <section>
+      <h2>Antecedentes</h2>
+      <p>
+        No início do século XVI, a Europa estava em busca de novas rotas comerciais para as Índias, principalmente devido à demanda por especiarias e produtos exóticos. Portugal, com sua longa tradição marítima, liderava essas expedições.
+      </p>
+    </section>
+
+    <section>
+      <h2>A Chegada de Pedro Álvares Cabral</h2>
+      <p>
+        Em 22 de abril de 1500, a frota comandada por Pedro Álvares Cabral chegou ao litoral brasileiro, mais precisamente na região hoje conhecida como Porto Seguro, no estado da Bahia. Este evento marcou oficialmente o início da colonização portuguesa na América do Sul.
+        </p>
+        <img src="imagens/descobrimento.jpg" alt="Pedro Álvares Cabral" style="display:block; margin-left:auto; margin-right:auto; max-width:100%; height:200px; margin-top:1rem;">
+    
+    </section>
+
+    <section>
+      <h2>O Primeiro Contato</h2>
+      <p>
+        Os portugueses tiveram o primeiro contato com os povos indígenas, que habitavam a região há milhares de anos. Houve trocas culturais e comerciais, mas também surgiram conflitos devido às diferenças de costumes e à tentativa de dominação.
+     <img src="imagens/descobrimento-do-brasil.webp" alt="Descobrimento do Brasil" style="max-width:100%; height:auto; margin-top:1rem;">
+    </p>
+    </section>
+
+    <section>
+      <h2>O Nome do Brasil</h2>
+      <p>
+        Inicialmente chamado de "Terra de Vera Cruz", o território passou a ser conhecido como "Brasil" devido à exploração do pau-brasil, uma árvore de madeira avermelhada muito valorizada na Europa para a produção de tinturas.
+      </p>
+    </section>
+
+    <section>
+      <h2>Consequências</h2>
+      <p>
+        O descobrimento do Brasil abriu caminho para a colonização, a exploração econômica e a imposição de uma nova cultura sobre os povos indígenas. Ele também marcou o início do comércio transatlântico e a formação do que hoje é o território brasileiro.
+      </p>
+    </section>
+  </main>
+
+  <footer style="display:none;">
+    &copy; 2025 Descobrimento do Brasil
+  </footer>
+
+  <!-- Animação minimalista da caravela em CSS -->
+<div class="intro" id="intro">
+  <div class="ship">
+    <div class="sail"></div>
+    <div class="hull"></div>
+  </div>
+  <div class="sea">
+    <div class="wave"></div>
+    <div class="wave"></div>
+  </div>
+  <div class="title-intro">Descobrimento do Brasil</div>
+</div>
+
+<script>
+  // Após 4 segundos, remove a animação e mostra o conteúdo principal
+  setTimeout(() => {
+    const intro = document.getElementById("intro");
+    if (intro) intro.style.display = "none";
+
+    // Mostra header, main, footer e botão voltar
+    const header = document.querySelector("header");
+    const main = document.querySelector("main");
+    const footer = document.querySelector("footer");
+    const btn = document.getElementById("btnVoltar");
+
+    if (header) header.style.display = "block";
+    if (main) main.style.display = "block";
+    if (footer) footer.style.display = "block";
+    if (btn) btn.style.display = "block";
+  }, 4000);
+</script>
+</body>
+</html>

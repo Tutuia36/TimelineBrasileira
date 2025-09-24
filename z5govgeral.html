@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Governo-Geral</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #f4e1c1;
+      color: #2c2c2c;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #7b2d26;
+      color: #fffaf0;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      background-color: #fffaf0;
+      border: 2px solid #5c4033;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    section:hover {
+      transform: scale(1.02);
+      box-shadow: 4px 4px 15px rgba(0,0,0,0.2);
+    }
+
+    section h2 {
+      color: #7b2d26;
+      margin-top: 0;
+    }
+
+    section p {
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #5c4033;
+    }
+
+    .intro {
+      position: fixed;
+      width: 250px;
+      height: 250px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: #f4e1c1;
+      border: 2px solid #5c4033;
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+      z-index: 1000;
+      overflow: hidden;
+    }
+
+    .gov {
+      position: relative;
+      width: 120px;
+      height: 120px;
+    }
+
+    .center {
+      width: 50px;
+      height: 50px;
+      background-color: #8b5a2b;
+      position: absolute;
+      top: 35px;
+      left: 35px;
+      transform: scale(0);
+      animation: grow 0.8s forwards;
+    }
+
+    .block {
+      width: 20px;
+      height: 20px;
+      background-color: #d2691e;
+      position: absolute;
+      transform: scale(0);
+      animation: grow 0.8s forwards;
+    }
+
+    .block1 { top: 0; left: 0; animation-delay: 0.3s; }
+    .block2 { top: 0; right: 0; animation-delay: 0.5s; }
+    .block3 { bottom: 0; left: 50%; transform: translateX(-50%) scale(0); animation-delay: 0.7s; }
+
+    @keyframes grow {
+      to { transform: scale(1); }
+    }
+
+    .title-intro {
+      position: absolute;
+      top: 10px;
+      width: 100%;
+      text-align: center;
+      font-size: 1rem;
+      color: #7b2d26;
+      font-weight: bold;
+      opacity: 0;
+      animation: fadeIn 1s forwards;
+      animation-delay: 1.5s;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+    <!-- Adicione no início do <body> de cada página de evento -->
+<button id="btnVoltar" onclick="window.location.href='MAIN.HTML'" style="
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: #5c4033;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 1001;
+">← Voltar</button>
+
+  <!-- Animação minimalista da Criação do Governo-Geral -->
+  <div class="intro" id="intro">
+    <div class="gov">
+      <div class="center"></div>
+      <div class="block block1"></div>
+      <div class="block block2"></div>
+      <div class="block block3"></div>
+    </div>
+    <div class="title-intro">Criação do Governo-Geral</div>
+  </div>
+
+  <header style="display:none;">
+    <h1>Criação do Governo-Geral</h1>
+  </header>
+
+  <main style="display:none;">
+    <section>
+      <h2>Contexto Histórico</h2>
+      <p>
+        As Capitanias Hereditárias enfrentaram inúmeros problemas, como má administração, isolamento, ataques indígenas e falta de recursos. Para centralizar o poder e organizar melhor a colonização, Portugal criou o Governo-Geral em 1549.
+      </p>
+    </section>
+
+    <section>
+      <h2>Objetivos do Governo-Geral</h2>
+      <p>
+        O Governo-Geral tinha como principais objetivos:
+        <ul>
+          <li>Unificar a administração das capitanias e criar leis comuns.</li>
+          <li>Defender o território contra invasões estrangeiras e conflitos internos.</li>
+          <li>Promover o desenvolvimento econômico e incentivar o povoamento.</li>
+        </ul>
+      </p>
+      <img src="imagens/govger.webp" alt="" style="width:60%; max-width:350px; border-radius: 10px; margin-top: 1rem; display:block; margin-left:auto; margin-right:auto;">
+    </section>
+
+    <section>
+      <h2>Tomé de Sousa</h2>
+      <p>
+        O primeiro governador-geral do Brasil foi <strong>Tomé de Sousa</strong>, que chegou em 1549 com uma frota e colonos, incluindo jesuítas. Ele fundou a cidade de <strong>Salvador</strong>, que se tornou a primeira capital do Brasil, e organizou a administração centralizada.
+      </p>
+      <img src="imagens/tome.png" alt="" style="width:60%; max-width:350px; border-radius: 10px; margin-top: 1rem; display:block; margin-left:auto; margin-right:auto;">
+    </section>
+
+    <section>
+      <h2>Principais Medidas</h2>
+      <p>
+        Entre as medidas do Governo-Geral estavam:
+        <ul>
+          <li>Criação de cidades e fortalezas estratégicas.</li>
+          <li>Organização de feitorias e incentivos à agricultura e pecuária.</li>
+          <li>Atuação dos jesuítas para catequização e educação dos indígenas.</li>
+        </ul>
+      </p>
+    </section>
+
+    <section>
+      <h2>Importância Histórica</h2>
+      <p>
+        A criação do Governo-Geral marcou o início da administração centralizada no Brasil, garantindo maior controle do território, proteção contra invasores e planejamento para o crescimento econômico e social, consolidando a presença portuguesa na América.
+      </p>
+    </section>
+  </main>
+
+  <footer style="display:none;">
+    &copy; 2025 Criação do Governo-Geral do Brasil
+  </footer>
+
+  <script>
+    // Após 4 segundos, remove a animação e mostra o conteúdo principal
+    setTimeout(() => {
+      const intro = document.getElementById("intro");
+      if (intro) intro.style.display = "none";
+
+      const header = document.querySelector("header");
+      const main = document.querySelector("main");
+      const footer = document.querySelector("footer");
+      const btn = document.getElementById("btnVoltar");
+
+      if (header) header.style.display = "block";
+      if (main) main.style.display = "block";
+      if (footer) footer.style.display = "block";
+      if (btn) btn.style.display = "block";
+    }, 4000);
+  </script>
+</body>
+</html>

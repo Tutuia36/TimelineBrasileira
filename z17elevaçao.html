@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elevação do Brasil a Reino Unido a Portugal e Algarves</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #f4e1c1;
+      color: #2c2c2c;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #7b2d26;
+      color: #fffaf0;
+      text-align: center;
+      padding: 2rem 1rem;
+      display: none; /* Inicialmente oculto para animação */
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      display: none; /* aparece depois */
+    }
+
+    section {
+      background-color: #fffaf0;
+      border: 2px solid #5c4033;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    section:hover {
+      transform: scale(1.02);
+      box-shadow: 4px 4px 15px rgba(0,0,0,0.2);
+    }
+
+    section h2 {
+      color: #7b2d26;
+      margin-top: 0;
+    }
+
+    section p {
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #5c4033;
+      display: none; /* aparece depois */
+    }
+
+    /* Animação da Elevação do Brasil */
+    .intro {
+      position: fixed;
+      width: 250px;
+      height: 250px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #fffaf0;
+      border: 2px solid #5c4033;
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+      overflow: hidden;
+      z-index: 1000;
+    }
+
+    .territory {
+      position: relative;
+      width: 200px;
+      height: 180px;
+    }
+
+    .portugal, .brasil {
+      width: 50px;
+      height: 50px;
+      background: #8b5a2b;
+      position: absolute;
+      bottom: 0;
+      transform: scale(0);
+      border-radius: 8px;
+      animation: grow 0.5s forwards;
+    }
+
+    .portugal { left: 20px; animation-delay: 0s; }
+    .brasil { right: 20px; animation-delay: 0.5s; }
+
+    .crown {
+      width: 30px;
+      height: 30px;
+      background: gold;
+      clip-path: polygon(50% 0%, 60% 30%, 100% 30%, 70% 50%, 80% 100%, 50% 70%, 20% 100%, 30% 50%, 0% 30%, 40% 30%);
+      position: absolute;
+      top: 10px;
+      left: 20px;
+      opacity: 0;
+      animation: moveCrown 2s forwards;
+      animation-delay: 1s;
+    }
+
+    @keyframes grow {
+      to { transform: scale(1); }
+    }
+
+    @keyframes moveCrown {
+      0% { top: 10px; left: 20px; opacity: 1; }
+      50% { top: 40px; left: 80px; }
+      100% { top: 10px; left: 140px; opacity: 1; }
+    }
+
+    /* Botão voltar */
+    .btn-back {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      background: #5c4033;
+      color: white;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      z-index: 2000; /* sempre acima da animação */
+    }
+  </style>
+</head>
+<body>
+  <!-- Botão voltar funcional desde o início -->
+  <button class="btn-back" onclick="window.location.href='MAIN.HTML'">← Voltar</button>
+
+  <!-- Animação inicial -->
+  <div class="intro" id="intro">
+    <div class="territory">
+      <div class="portugal"></div>
+      <div class="brasil"></div>
+      <div class="crown"></div>
+    </div>
+  </div>
+
+  <header>
+    <h1>Elevação do Brasil a Reino Unido a Portugal e Algarves</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Contexto Histórico</h2>
+      <p>
+        Em 1815, após a transferência da corte portuguesa para o Brasil e o fim das guerras napoleônicas, o Brasil foi elevado à categoria de <b>Reino Unido a Portugal e Algarves</b>, tornando-se juridicamente um reino igual a Portugal dentro do mesmo império.
+      </p>
+    </section>
+
+    <section>
+      <h2>Motivos da Elevação</h2>
+      <ul>
+        <li>Reconhecer a importância econômica e política do Brasil dentro do Império Português.</li>
+        <li>Fortalecer a posição da Coroa Portuguesa perante outras potências europeias.</li>
+        <li>Legalizar a administração central do Império sediada no Rio de Janeiro.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Consequências Políticas</h2>
+      <ul>
+        <li>O Brasil deixou de ser uma colônia e passou a ter representantes oficiais nos órgãos de governo do Reino Unido.</li>
+        <li>O status de reino aumentou o prestígio internacional e fortaleceu a soberania brasileira.</li>
+        <li>Abriu caminho para maior autonomia e, posteriormente, a independência do Brasil.</li>
+      </ul>
+      <img src="imagens/Flag_of_the_United_Kingdom_of_Portugal,_Brazil,_and_the_Algarves.png" alt="" style="width:60%; max-width:350px; border-radius: 10px; margin-top: 1rem; display:block; margin-left:auto; margin-right:auto;">
+    </section>
+
+    <section>
+      <h2>Impactos Sociais e Econômicos</h2>
+      <ul>
+        <li>Estímulo ao comércio e à economia.</li>
+        <li>Aumento da imigração europeia e desenvolvimento urbano, especialmente no Rio de Janeiro.</li>
+        <li>Fortalecimento de elites locais e integração de diferentes regiões do território brasileiro.</li>
+      </ul>
+      <img src="imagens/Portuguese_empire_1800.png" alt="" style="width:60%; max-width:350px; border-radius: 10px; margin-top: 1rem; display:block; margin-left:auto; margin-right:auto;">
+    </section>
+
+    <section>
+      <h2>Importância Histórica</h2>
+      <p>
+        A elevação do Brasil a Reino Unido a Portugal e Algarves foi um marco no processo de afirmação do Brasil como entidade política independente, preparando o caminho para a independência em 1822.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Elevação do Brasil a Reino Unido a Portugal e Algarves
+  </footer>
+
+  <script>
+    // Após 4 segundos, esconder a animação e mostrar conteúdo
+    setTimeout(() => {
+      const intro = document.getElementById("intro");
+      if (intro) intro.style.display = "none";
+
+      document.querySelector("header").style.display = "block";
+      document.querySelector("main").style.display = "block";
+      document.querySelector("footer").style.display = "block";
+    }, 4000);
+  </script>
+</body>
+</html>

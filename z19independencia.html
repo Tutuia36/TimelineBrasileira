@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Independência do Brasil</title>
+<style>
+  body {
+    font-family: 'Georgia', serif;
+    background-color: #f4e1c1;
+    color: #2c2c2c;
+    margin: 0;
+    padding: 0;
+  }
+
+  header, main, footer {
+    display: none; /* conteúdo oculto até animação terminar */
+  }
+
+  header {
+    background-color: #7b2d26;
+    color: #fffaf0;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  header h1 { margin: 0; font-size: 2.5rem; }
+
+  main { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+
+  section {
+    background-color: #fffaf0;
+    border: 2px solid #5c4033;
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  section:hover {
+    transform: scale(1.02);
+    box-shadow: 4px 4px 15px rgba(0,0,0,0.2);
+  }
+
+  section h2 { color: #7b2d26; margin-top: 0; }
+  section p { line-height: 1.6; }
+
+  footer { text-align: center; padding: 1rem; font-size: 0.9rem; color: #5c4033; }
+
+  /* --- Animação das bandeiras --- */
+  .intro {
+    position: fixed;
+    width: 300px;
+    height: 150px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fffaf0;
+    border: 2px solid #5c4033;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    overflow: hidden;
+    z-index: 1000;
+  }
+
+  .flags {
+    position: relative;
+    width: 250px;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .flag {
+    width: 60px;
+    height: 40px;
+    border: 2px solid #5c4033;
+    border-radius: 4px;
+  }
+
+  .portugal { background: linear-gradient(to right, green 50%, red 50%); }
+  .brasil { background: linear-gradient(to right, green 60%, yellow 40%); }
+
+  .chain-left, .chain-right {
+    width: 40px;
+    height: 8px;
+    background: #5c4033;
+    position: absolute;
+    top: 16px;
+    transform-origin: center;
+    animation: break 2s forwards;
+    animation-delay: 1s;
+  }
+
+  .chain-left { right: 50%; margin-right: 2px; }
+  .chain-right { left: 50%; margin-left: 2px; }
+
+  @keyframes break {
+    0% { transform: scaleX(1); opacity: 1; }
+    50% { transform: scaleX(1.2); }
+    100% { transform: scaleX(0); opacity: 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Animação de introdução -->
+<div class="intro" id="intro">
+  <div class="flags">
+    <div class="flag portugal"></div>
+    <div class="chain-left"></div>
+    <div class="chain-right"></div>
+    <div class="flag brasil"></div>
+  </div>
+</div>
+
+<!-- Botão Voltar -->
+<button onclick="window.location.href='MAIN.HTML'" style="
+position: fixed;
+top: 20px;
+left: 20px;
+padding: 10px 18px;
+border-radius: 8px;
+background: #5c4033;
+color: white;
+border: none;
+font-size: 16px;
+cursor: pointer;
+z-index: 1001;
+">← Voltar</button>
+
+<header>
+  <h1>Independência do Brasil (7 de Setembro)</h1>
+</header>
+
+<main>
+  <section>
+    <h2>Contexto Histórico</h2>
+    <p>
+      A Independência do Brasil foi proclamada em <strong>7 de setembro de 1822</strong>, quando Dom Pedro I declarou o país independente de Portugal.
+    </p>
+  </section>
+
+  <section>
+    <h2>Motivos da Independência</h2>
+    <p>
+      Entre os principais motivos:
+      <ul>
+        <li>Pressões de Portugal para recolonizar o Brasil.</li>
+        <li>Busca de maior autonomia política e econômica.</li>
+        <li>Influência de ideias liberais e independência em outras colônias.</li>
+      </ul>
+    </p>
+    <img src="imagens/mera.jpg" alt="" style="width:60%; max-width:350px; border-radius:10px; margin:1rem auto; display:block;">
+  </section>
+
+  <section>
+    <h2>O Grito do Ipiranga</h2>
+    <p>No dia 7 de setembro de 1822, Dom Pedro proclamou: <strong>"Independência ou Morte!"</strong></p>
+  </section>
+
+  <section>
+    <h2>Consequências Políticas</h2>
+    <p>
+      A independência trouxe mudanças:
+      <ul>
+        <li>Fim do domínio português e início do <strong>Império do Brasil</strong>.</li>
+        <li>Dom Pedro I torna-se o primeiro imperador brasileiro.</li>
+        <li>Criação de novas leis e instituições próprias.</li>
+      </ul>
+      <img src="imagens/imp.jpg" alt="" style="width:60%; max-width:350px; border-radius:10px; margin:1rem auto; display:block;">
+    </p>
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 Independência do Brasil
+</footer>
+
+<script>
+  // Após 4 segundos, some a animação e exibe conteúdo
+  setTimeout(() => {
+    document.getElementById("intro").style.display = "none";
+    document.querySelector("header").style.display = "block";
+    document.querySelector("main").style.display = "block";
+    document.querySelector("footer").style.display = "block";
+  }, 4000);
+</script>
+
+</body>
+</html>

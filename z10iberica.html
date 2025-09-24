@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>União Ibérica e Invasões</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #f4e1c1;
+      color: #2c2c2c;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #7b2d26;
+      color: #fffaf0;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      background-color: #fffaf0;
+      border: 2px solid #5c4033;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    section:hover {
+      transform: scale(1.02);
+      box-shadow: 4px 4px 15px rgba(0,0,0,0.2);
+    }
+
+    section h2 {
+      color: #7b2d26;
+      margin-top: 0;
+    }
+
+    section p {
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #5c4033;
+    }
+
+    /* Animação da União Ibérica e Invasões */
+    .intro {
+      position: fixed;
+      width: 250px;
+      height: 250px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: #fffaf0;
+      border: 2px solid #5c4033;
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 3px 3px 15px rgba(0,0,0,0.2);
+      z-index: 1000;
+      overflow: hidden;
+    }
+
+    .union {
+      position: relative;
+      width: 150px;
+      height: 150px;
+    }
+
+    .block {
+      width: 60px;
+      height: 60px;
+      position: absolute;
+      bottom: 0;
+      transform: scale(0);
+      animation: rise 0.8s forwards;
+    }
+
+    .block-portugal { 
+      left: 0; 
+      background-color: #8b5a2b; 
+      animation-delay: 0s;
+    }
+    .block-spain { 
+      right: 0; 
+      background-color: #d2691e; 
+      animation-delay: 0.3s;
+    }
+
+    .invader {
+      width: 15px;
+      height: 30px;
+      background-color: #5c4033;
+      position: absolute;
+      top: -30px;
+      transform: translateY(0);
+      animation: invade 1s forwards;
+    }
+
+    .inv1 { left: 10px; animation-delay: 0.6s; }
+    .inv2 { left: 60px; animation-delay: 0.8s; }
+    .inv3 { right: 10px; animation-delay: 1s; }
+
+    @keyframes rise {
+      to { transform: scale(1); }
+    }
+
+    @keyframes invade {
+      to { transform: translateY(180px); }
+    }
+  </style>
+</head>
+<body>
+    <!-- Adicione no início do <body> de cada página de evento -->
+<button onclick="window.location.href='MAIN.HTML'" style="
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: #5c4033;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 1001;
+">← Voltar</button>
+  <header>
+    <h1>União Ibérica e Invasões</h1>
+  </header>
+
+  <div class="intro" id="intro">
+    <div class="union">
+      <div class="block block-portugal"></div>
+      <div class="block block-spain"></div>
+      <div class="invader inv1"></div>
+      <div class="invader inv2"></div>
+      <div class="invader inv3"></div>
+    </div>
+  </div>
+
+  <main style="display:none;">
+    <section>
+      <h2>Contexto da União Ibérica</h2>
+      <p>
+        Entre 1580 e 1640, Portugal e Espanha estiveram unidos sob a mesma coroa, período conhecido como **União Ibérica**. Durante esse tempo, a presença portuguesa no Brasil ficou vulnerável, pois inimigos da Espanha passaram a atacar o território.
+      </p>
+      <img src="imagens/band.png" alt="" style="width:60%; max-width:350px; border-radius: 10px; margin-top: 1rem; display:block; margin-left:auto; margin-right:auto;">
+    </section>
+
+    <section>
+      <h2>Invasões Estrangeiras</h2>
+      <p>
+        O Brasil sofreu diversas invasões de franceses e holandeses:
+        <ul>
+          <li><strong>Franceses:</strong> tentaram se estabelecer no Maranhão e no Rio de Janeiro, atraídos pelo comércio de pau-brasil.</li>
+          <li><strong>Holandeses:</strong> invadiram principalmente o Nordeste, com foco em Pernambuco, buscando o controle do açúcar.</li>
+        </ul>
+      </p>
+      <img src="imagens/iber.jpg" alt="" style="width:60%; max-width:350px; border-radius: 10px; margin-top: 1rem; display:block; margin-left:auto; margin-right:auto;">
+    </section>
+
+    <section>
+      <h2>Resistência Portuguesa</h2>
+      <p>
+        Apesar das invasões, os portugueses organizaram a resistência com ajuda dos colonos e de aliados indígenas. Fortificações, milícias e ações estratégicas permitiram recuperar territórios ocupados e consolidar o controle colonial.
+      </p>
+    </section>
+
+    <section>
+      <h2>Impactos Econômicos e Sociais</h2>
+      <p>
+        As invasões causaram grandes prejuízos econômicos, especialmente nas áreas de produção de açúcar e comércio. Além disso, provocaram mudanças sociais, estimulando alianças entre colonos e indígenas e reforçando a necessidade de defesa organizada.
+      </p>
+    </section>
+
+    <section>
+      <h2>Importância Histórica</h2>
+      <p>
+        A União Ibérica e as invasões estrangeiras destacam a vulnerabilidade inicial do Brasil colonial e a importância da defesa territorial. Esses acontecimentos reforçaram a presença portuguesa e a centralização administrativa necessária para proteger a colônia.
+      </p>
+    </section>
+  </main>
+
+  <footer style="display:none;">
+    &copy; 2025 União Ibérica e Invasões no Brasil
+  </footer>
+
+  <script>
+    // Esconder a animação e mostrar o conteúdo principal após 4 segundos
+    setTimeout(() => {
+      const intro = document.getElementById("intro");
+      if (intro) intro.style.display = "none";
+
+      const header = document.querySelector("header");
+      const main = document.querySelector("main");
+      const footer = document.querySelector("footer");
+
+      if (header) header.style.display = "block";
+      if (main) main.style.display = "block";
+      if (footer) footer.style.display = "block";
+    }, 4000);
+  </script>
+</body>
+</html>

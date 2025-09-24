@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divisão do Brasil em Dois Estados</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #f4e1c1;
+      color: #2c2c2c;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #7b2d26;
+      color: #fffaf0;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      background-color: #fffaf0;
+      border: 2px solid #5c4033;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    section:hover {
+      transform: scale(1.02);
+      box-shadow: 4px 4px 15px rgba(0,0,0,0.2);
+    }
+
+    section h2 {
+      color: #7b2d26;
+      margin-top: 0;
+    }
+
+    section p {
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #5c4033;
+    }
+
+    /* Animação da Divisão do Brasil em dois Estados */
+    .intro {
+      position: fixed;
+      width: 300px;
+      height: 200px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: #fffaf0;
+      border: 2px solid #5c4033;
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 3px 3px 15px rgba(0,0,0,0.2);
+      z-index: 1000;
+      overflow: hidden;
+    }
+
+    .map {
+      position: relative;
+      width: 160px;
+      height: 260px;
+      display: flex;
+      flex-direction: column; /* vertical */
+      align-items: stretch;
+      transform: rotate(90deg); /* rotaciona tudo em 90 graus */
+    }
+
+    .state {
+      width: 100%;
+      height: 50%;
+      transform: scaleY(0);
+      animation: expand 0.8s forwards;
+    }
+
+    .state-left { 
+      background-color: #8b5a2b; 
+      animation-delay: 0s;
+      border-top-left-radius: 8px;
+      border-top-right-radius: 8px;
+    }
+    .state-right { 
+      background-color: #228B22; /* verde */
+      animation-delay: 0.5s;
+      border-bottom-left-radius: 8px;
+      border-bottom-right-radius: 8px;
+    }
+
+    .divider {
+      height: 0;
+      width: 100%;
+      background-color: #5c4033;
+      animation: draw 0.5s forwards;
+      animation-delay: 0.8s;
+    }
+
+    @keyframes expand {
+      to { transform: scaleY(1); }
+    }
+
+    @keyframes draw {
+      to { height: 2px; }
+    }
+  </style>
+</head>
+<body>
+    <!-- Adicione no início do <body> de cada página de evento -->
+<button onclick="window.location.href='MAIN.HTML'" style="
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: #5c4033;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 1001;
+">← Voltar</button>
+  <header>
+    <h1>Divisão do Brasil em Dois Estados</h1>
+  </header>
+
+  <div class="intro" id="intro">
+    <div class="map">
+      <div class="state state-left"></div>
+      <div class="divider"></div>
+      <div class="state state-right"></div>
+    </div>
+  </div>
+
+  <main style="display:none;">
+    <section>
+      <h2>Contexto Histórico</h2>
+      <p>
+        No século XVII, Portugal enfrentava dificuldades na administração do vasto território brasileiro, além da ameaça de invasões estrangeiras. Para facilitar o controle, decidiu-se dividir o Brasil em dois Estados distintos em 1621.
+      </p>
+    </section>
+
+    <section>
+      <h2>Estados Criados</h2>
+      <p>
+        A divisão criou:
+        <ul>
+          <li><strong>Estado do Brasil:</strong> abrangendo o território de São Vicente até o Rio Grande do Sul, com capital em Salvador.</li>
+          <li><strong>Estado do Maranhão:</strong> abrangendo o território do Norte e Nordeste, com capital em São Luís.</li>
+        </ul>
+      </p>
+      <img src="imagens/mara.jpg" alt="" style="width:60%; max-width:350px; border-radius: 10px; margin-top: 1rem; display:block; margin-left:auto; margin-right:auto;">
+    </section>
+
+    <section>
+      <h2>Objetivos da Divisão</h2>
+      <p>
+        Os principais objetivos eram:
+        <ul>
+          <li>Melhorar a administração do território e a arrecadação de impostos.</li>
+          <li>Fortalecer a defesa contra invasões de franceses, holandeses e outros inimigos.</li>
+          <li>Incentivar o desenvolvimento econômico das regiões separadamente.</li>
+        </ul>
+      </p>
+    </section>
+
+    <section>
+      <h2>Impactos na Colonização</h2>
+      <p>
+        A divisão permitiu uma administração mais próxima das diferentes regiões do Brasil, fortalecendo a presença portuguesa e aumentando a eficiência na defesa e exploração econômica, principalmente nas áreas de comércio e agricultura.
+      </p>
+    </section>
+
+    <section>
+      <h2>Importância Histórica</h2>
+      <p>
+        A criação dos dois Estados foi um passo importante na centralização administrativa e na organização territorial do Brasil colonial, preparando o caminho para a integração futura do país e a consolidação da presença portuguesa.
+      </p>
+    </section>
+  </main>
+
+  <footer style="display:none;">
+    &copy; 2025 Divisão do Brasil em Dois Estados
+  </footer>
+
+  <script>
+    // Esconder a animação e mostrar o conteúdo principal após 4 segundos
+    setTimeout(() => {
+      const intro = document.getElementById("intro");
+      if (intro) intro.style.display = "none";
+
+      const header = document.querySelector("header");
+      const main = document.querySelector("main");
+      const footer = document.querySelector("footer");
+
+      if (header) header.style.display = "block";
+      if (main) main.style.display = "block";
+      if (footer) footer.style.display = "block";
+    }, 4000);
+  </script>
+</body>
+</html>

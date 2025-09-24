@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transferência da Capital para o Rio de Janeiro</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #f4e1c1;
+      color: #2c2c2c;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #7b2d26;
+      color: #fffaf0;
+      text-align: center;
+      padding: 2rem 1rem;
+      display: none; /* Inicialmente oculto para a animação */
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      background-color: #fffaf0;
+      border: 2px solid #5c4033;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    section:hover {
+      transform: scale(1.02);
+      box-shadow: 4px 4px 15px rgba(0,0,0,0.2);
+    }
+
+    section h2 {
+      color: #7b2d26;
+      margin-top: 0;
+    }
+
+    section p {
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #5c4033;
+    }
+
+    /* Animação da Transferência da Capital com Coroa */
+    .intro {
+      position: fixed;
+      width: 250px;
+      height: 250px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #fffaf0;
+      border: 2px solid #5c4033;
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+      overflow: hidden;
+      z-index: 1000;
+    }
+
+    .territory {
+      position: relative;
+      width: 180px;
+      height: 180px;
+    }
+
+    .salvador, .rio {
+      width: 40px;
+      height: 40px;
+      background: #8b5a2b;
+      position: absolute;
+      bottom: 0;
+      transform: scale(0);
+      border-radius: 5px;
+      animation: grow 0.5s forwards;
+    }
+
+    .salvador { left: 30px; animation-delay: 0s; }
+    .rio { right: 30px; animation-delay: 1s; }
+
+    .crown {
+      width: 20px;
+      height: 20px;
+      background: gold;
+      clip-path: polygon(50% 0%, 60% 30%, 100% 30%, 70% 50%, 80% 100%, 50% 70%, 20% 100%, 30% 50%, 0% 30%, 40% 30%);
+      position: absolute;
+      bottom: 40px;
+      left: 30px;
+      animation: moveCrown 1.5s forwards;
+      animation-delay: 0.6s;
+    }
+
+    @keyframes grow {
+      to { transform: scale(1); }
+    }
+
+    @keyframes moveCrown {
+      to { left: 110px; bottom: 40px; }
+    }
+  </style>
+</head>
+<body>
+    <!-- Adicione no início do <body> de cada página de evento -->
+<button onclick="window.location.href='MAIN.HTML'" style="
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  background: #5c4033;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 1001;
+">← Voltar</button>
+
+<!-- Animação da Transferência da Capital com Coroa -->
+<div class="intro" id="intro">
+  <div class="territory">
+    <div class="salvador"></div>
+    <div class="rio"></div>
+    <div class="crown"></div>
+  </div>
+</div>
+
+  <header>
+    <h1>Transferência da Capital para o Rio de Janeiro</h1>
+  </header>
+
+  <main style="display:none;">
+    <section>
+      <h2>Contexto Histórico</h2>
+      <p>
+        Em 1763, a capital do Brasil foi transferida de **Salvador** para o **Rio de Janeiro**, devido à importância econômica e estratégica da região Sudeste, principalmente por causa da mineração em Minas Gerais e do comércio do ouro.
+      </p>
+    </section>
+
+    <section>
+      <h2>Motivos da Transferência</h2>
+      <p>
+        Os principais motivos para a mudança foram:
+        <ul>
+          <li>Proximidade com as regiões mineradoras, facilitando a fiscalização e arrecadação de impostos.</li>
+          <li>Maior segurança frente a invasões estrangeiras no Nordeste.</li>
+          <li>Centralização administrativa e econômica em uma região mais estratégica para a Coroa portuguesa.</li>
+        </ul>
+      </p>
+      <img src="imagens/rio.webp" alt="" style="width:60%; max-width:350px; border-radius: 10px; margin-top: 1rem; display:block; margin-left:auto; margin-right:auto;">
+    </section>
+
+    <section>
+      <h2>Impactos Econômicos</h2>
+      <p>
+        A transferência fortaleceu o Rio de Janeiro como centro comercial e administrativo, estimulou o crescimento urbano e atraiu comerciantes, burocratas e militares. A cidade tornou-se a porta de entrada para riquezas extraídas de Minas Gerais e de outras regiões.
+      </p>
+    </section>
+
+    <section>
+      <h2>Impactos Sociais e Urbanísticos</h2>
+      <p>
+        O Rio de Janeiro passou por intenso crescimento urbano, com construção de novos edifícios administrativos, praças, estradas e infraestrutura portuária. A mudança também influenciou a sociedade local, atraindo elites, trabalhadores e servos públicos para a nova capital.
+      </p>
+    </section>
+
+    <section>
+      <h2>Importância Histórica</h2>
+      <p>
+        A transferência da capital para o Rio de Janeiro marcou uma reorganização política e econômica do Brasil colonial, consolidando a região Sudeste como o centro da administração portuguesa e preparando o caminho para o desenvolvimento futuro do país.
+      </p>
+    </section>
+  </main>
+
+  <footer style="display:none;">
+    &copy; 2025 Transferência da Capital para o Rio de Janeiro
+  </footer>
+
+  <script>
+    setTimeout(() => {
+      const intro = document.getElementById("intro");
+      if (intro) intro.style.display = "none";
+
+      const header = document.querySelector("header");
+      const main = document.querySelector("main");
+      const footer = document.querySelector("footer");
+
+      if (header) header.style.display = "block";
+      if (main) main.style.display = "block";
+      if (footer) footer.style.display = "block";
+    }, 4000);
+  </script>
+</body>
+</html>
